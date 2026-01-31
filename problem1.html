@@ -1,0 +1,23 @@
+<div id="container"></div>
+
+<script>
+  const container = document.getElementById("container");
+  const ul = document.createElement("ul");
+
+  const students = [
+    { name: "Rahul", marks: 85 },
+    { name: "Anita", marks: 92 },
+    { name: "Karan", marks: 78 }
+  ];
+
+  students.forEach(s => {
+    const li = document.createElement("li");
+    li.textContent = `${s.name} – ${s.marks}`;
+    li.style.backgroundColor = "#dbeafe";
+    li.style.margin = "5px";
+    li.style.padding = "8px";
+    ul.appendChild(li);
+  });
+
+  container.appendChild(ul);
+</script>
